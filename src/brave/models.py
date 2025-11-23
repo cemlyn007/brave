@@ -258,7 +258,7 @@ class VideoData(BaseModel):
     duration: str | None = Field(
         None, description="A time string representing the duration of the video."
     )
-    views: str | None = Field(None, description="The number of views of the video.")
+    views: int | None = Field(None, description="The number of views of the video.")
     creator: str | None = Field(None, description="The creator of the video.")
     publisher: str | None = Field(None, description="The publisher of the video.")
     thumbnail: Thumbnail | None = Field(
